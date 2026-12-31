@@ -190,12 +190,8 @@
     <img src="https://img.shields.io/badge/GitHub-101018?style=for-the-badge&logo=github&logoColor=white">
   </a>
 
-  <a href="https://www.instagram.com/aethergases/">
-    <img src="https://img.shields.io/badge/Aether-101018?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
-
-  <a href="https://www.instagram.com/sinara.oficial/">
-    <img src="https://img.shields.io/badge/Sinara-101018?style=for-the-badge&logo=instagram&logoColor=white">
+  <a href="https://www.instagram.com/dahoraisa/">
+    <img src="https://img.shields.io/badge/Instagram-101018?style=for-the-badge&logo=instagram&logoColor=white">
   </a>
 
 </p>
